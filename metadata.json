@@ -1,0 +1,6 @@
+{
+  "name": "KST FOODS",
+  "description": "Luxury table ordering menu, WhatsApp receipt dispatch, Admin menu manager, and printable Table QR tent cards for KST FOODS, Malir, Karachi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

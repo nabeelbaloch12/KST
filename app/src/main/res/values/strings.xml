@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">KST FOODS</string>
+    <string name="restaurant_name">KST FOODS</string>
+    <string name="restaurant_tagline">Fine Charcoal Grill &amp; Gourmet Fast Food</string>
+    <string name="restaurant_address">Saima Green Velly, Jam Goth, Malir, Karachi</string>
+    <string name="default_whatsapp_display">+92331-2453409</string>
+    <string name="tab_customer_menu">Customer Menu</string>
+    <string name="tab_admin_panel">Admin Panel</string>
+    <string name="search_placeholder">Search deals, burgers, karahi, BBQ…</string>
+    <string name="table_select_prompt">Select Table</string>
+    <string name="table_locked_label">QR Locked</string>
+    <string name="hero_badge">KARACHI SIGNATURE</string>
+    <string name="hero_title">Elevated Grill &amp; Craft Burgers</string>
+    <string name="hero_subtitle">Scan, customize &amp; send your order straight to our kitchen on WhatsApp.</string>
+    <string name="hero_cta">Explore Deals</string>
+    <string name="cart_button_label">View Order</string>
+    <string name="cart_empty_title">Your table order is empty</string>
+    <string name="cart_empty_subtitle">Add signature deals, sizzling BBQ, or gourmet burgers to begin.</string>
+    <string name="order_whatsapp_cta">Order on WhatsApp</string>
+    <string name="copy_receipt_cta">Copy Receipt Message</string>
+    <string name="receipt_copied_toast">Order receipt copied to clipboard</string>
+    <string name="admin_tab_menu">Menu Manager</string>
+    <string name="admin_tab_settings">WhatsApp</string>
+    <string name="admin_tab_qr">Table QR</string>
+    <string name="add_item_label">Add Item</string>
+    <string name="reset_menu_label">Reset Default</string>
+    <string name="print_tents_label">Print Table Tents</string>
+    <string name="sold_out_badge">SOLD OUT</string>
+    <string name="available_label">Available</string>
+</resources>
